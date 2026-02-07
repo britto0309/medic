@@ -1,0 +1,51 @@
+# Core Dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# ML/NLP Dependencies
+torch>=2.0.0
+transformers>=4.35.0
+scikit-learn>=1.5.0
+numpy>=1.26.0
+pandas>=2.2.0
+sentencepiece>=0.1.99
+
+# Medical NLP
+spacy>=3.7.0
+scispacy>=0.5.0
+# Run after install: python -m spacy download en_core_sci_md
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+pymongo==4.6.0
+
+# OCR and Document Processing
+pytesseract>=0.3.10
+opencv-python>=4.8.0
+Pillow>=10.0.0
+easyocr>=1.7.0
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+pdf2image>=1.16.0
+python-docx>=1.1.0
+
+# AI API
+groq>=0.4.0
+
+# Utilities
+requests==2.31.0
+aiohttp==3.9.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+python-dateutil==2.8.2
+
+# Development
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0
